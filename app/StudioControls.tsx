@@ -21,12 +21,12 @@ function initStudio() {
     rotor.style.setProperty('--ry', ((event.clientX - box.left) / box.width - 0.5) * 12 + 'deg')
   }, options)
   figure.addEventListener('pointerleave', resetTilt, options)
-  for (const button of figure.querySelectorAll('[data-mode]')) {
+  for (const button of Array.from(figure.querySelectorAll('[data-mode]'))) {
     button.addEventListener('click', () => {
       const mode = button.getAttribute('data-mode')
       rotor.src = '/rotor-' + mode + '.svg'
       rotor.alt = (mode === 'mesh' ? 'Wireframe' : 'Shaded') + ' view of a swept-blade fan rotor'
-      for (const item of figure.querySelectorAll('[data-mode]')) {
+      for (const item of Array.from(figure.querySelectorAll('[data-mode]'))) {
         item.setAttribute('aria-pressed', String(item === button))
       }
     }, options)

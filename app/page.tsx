@@ -16,7 +16,7 @@ export default function Home() {
       <a className="nav-github" href="https://github.com/aetherx0">GitHub</a>
       </header>
 <main>
-<section className="shell hero" aria-labelledby="title">
+<section className="shell hero" id="home" aria-labelledby="title">
       <div className="hero-copy">
       <p className="kicker">
       <i>
@@ -50,7 +50,7 @@ export default function Home() {
       </figure>
       </section>
 <section className="shell work section" id="work">
-      <div className="section-title">
+      <div className="section-title" id="projects">
       <h2>Selected work<span>.</span>
       </h2>
       <p>Design &amp; computation</p>
@@ -83,6 +83,8 @@ export default function Home() {
       </i>
       <i className="off">
       </i>
+      <i className="off">
+      </i>
       <i className="on">
       </i>
       <i className="on">
@@ -94,8 +96,6 @@ export default function Home() {
       <i className="on">
       </i>
       <i className="off">
-      </i>
-      <i className="on">
       </i>
       <i className="off">
       </i>
